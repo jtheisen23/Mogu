@@ -19,9 +19,16 @@ The filters apply to every tab. **Date range** presets: today, yesterday, last 7
 week/month/quarter/year to date, last week/month/quarter/year, or a custom range. **Compare to**:
 same period last year matched by weekday (the default: a Saturday is compared with a Saturday),
 the same calendar dates last year, the previous period, or a custom range. You can also group by
-day/week/month and pick locations (Alt/⌘-click shows only that location). The filters are saved
-in the URL, so a bookmarked or shared link opens the same view. Every table can be sorted and
-exported to CSV. Light and dark mode are both supported.
+day/week/month and pick locations from the **Locations** dropdown: *All locations* first, then
+each location. Clicking a name shows only that location; tick the boxes beside names to combine
+several. The tabs and filters stay at the top of the screen while you scroll; on a phone the
+filters fold behind a summary button. The filters are saved in the URL, so a bookmarked or shared
+link opens the same view. Every table can be sorted and exported to CSV, and its first column
+stays put when a wide table scrolls sideways. Light and dark mode are both supported.
+
+The KPI tiles are grouped into Sales, Discounts and Labor, and each has a small trend line for the
+selected dates (dashed: the comparison period). On Overview and Labor, clicking a tile shows that
+metric in the trend chart below it.
 
 ## Architecture
 
