@@ -255,10 +255,10 @@ function syncFilters() {
   $('f-cend').value = state.cend;
   syncLocationPicker();
   const { current, compare } = resolvedPeriods();
-  $('period-label').replaceChildren(
+  $('period-label').replaceChildren(...[
     h('div', {}, h('b', {}, fmtRange(current))),
     compare ? h('div', {}, `vs ${fmtRange(compare)}`) : null,
-  );
+  ].filter(Boolean));
   const presetLabel = state.preset === 'custom' ? 'Custom dates' : PRESETS.find(([k]) => k === state.preset)?.[1];
   $('filters-summary-main').textContent = allLocations.length > 1 ? `${presetLabel} · ${locSummary()}` : presetLabel;
   $('filters-summary-sub').textContent = current?.start ? `${fmtRange(current)}${compare ? ` vs ${fmtRange(compare)}` : ''}` : 'Pick a start and end date';
